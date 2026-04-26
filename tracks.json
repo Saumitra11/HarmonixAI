@@ -1,0 +1,27 @@
+{
+  "track_1.mp3": {
+    "duration": 190.22,
+    "tempo": 136.0,
+    "note": "F#"
+  },
+  "track_3.mp3": {
+    "duration": 157.33,
+    "tempo": 178.21,
+    "note": "B"
+  },
+  "track_2.mp3": {
+    "duration": 164.06,
+    "tempo": 129.2,
+    "note": "G#"
+  },
+  "track_5.mp3": {
+    "duration": 148.0,
+    "tempo": 117.45,
+    "note": "A#"
+  },
+  "track_4.mp3": {
+    "duration": 150.4,
+    "tempo": 152.0,
+    "note": "A#"
+  }
+}
